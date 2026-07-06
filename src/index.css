@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Kanit", "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Kanit", sans-serif;
+  
+  --color-brand-brown-50: #fbf7f4;
+  --color-brand-brown-100: #f4ebe3;
+  --color-brand-brown-200: #e7d3c3;
+  --color-brand-brown-300: #d4b59d;
+  --color-brand-brown-400: #be9273;
+  --color-brand-brown-500: #ab7553;
+  --color-brand-brown-600: #9c6344;
+  --color-brand-brown-700: #824f36;
+  --color-brand-brown-800: #6a412e;
+  --color-brand-brown-900: #573627;
+  --color-brand-brown-950: #2e1b13;
+
+  --color-brand-red-50: #fef2f2;
+  --color-brand-red-100: #fee2e2;
+  --color-brand-red-500: #dc2626;
+  --color-brand-red-600: #b91c1c;
+  --color-brand-red-700: #991b1b;
+  
+  --color-brand-yellow-400: #facc15;
+  --color-brand-yellow-500: #eab308;
+  --color-brand-yellow-600: #ca8a04;
+}
+
+@layer base {
+  body {
+    background-color: #1a0f0a;
+    background-image: radial-gradient(circle at 20% 20%, #4a1d1d 0%, transparent 40%),
+                      radial-gradient(circle at 80% 80%, #2d1b0d 0%, transparent 40%);
+    background-attachment: fixed;
+    @apply text-white font-sans antialiased selection:bg-brand-red-500 selection:text-white;
+  }
+}
+
+/* Custom scrollbar for premium touch */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #1a0f0a;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ffb703;
+}
+
+/* Glassmorphism Classes (Frosted Glass Theme) */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-panel-light {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+

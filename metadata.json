@@ -1,0 +1,8 @@
+{
+  "name": "Burger House",
+  "description": "เว็บไซต์สั่งอาหารและเดลิเวอรี่สำหรับร้าน Burger House สั่งซื้อเบอร์เกอร์โฮมเมดแสนอร่อยได้ง่ายๆ พร้อมระบบติดตามสถานะแบบเรียลไทม์",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
